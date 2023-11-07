@@ -19,7 +19,9 @@ Changes to the fallflying behavior (Elytra flight), when the Entity experiences 
 
 ## Blocked Player Inventory while flying
 
-Don't text and fly! ... or manage your pockets.
+Don't text and fly! ... or manage your pockets. 
+
+When enabled, players can't open their inventories, while flying.
 
 #### Conditions
 
