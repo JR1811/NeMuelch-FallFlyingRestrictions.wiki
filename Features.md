@@ -1,6 +1,6 @@
 ## FallFlying Movement changes
 
-Changes to the fallflying behavior (Elytra flight), when the Entity experiences bad weather, are applied. An additional downforce is used to increase the difficulty of flying.
+Changes to the fallflying behavior (Elytra flight), when the Entity experiences bad weather (rain and thunder), are applied. An additional downforce is used to increase the difficulty of flying.
 
 #### Conditions
 
