@@ -74,7 +74,7 @@ Zones can be specified to handle two different properties of fall flying:
 - start flying (aka. take-off) - checks when a player tries to start flying
 - interrupt flying - checks when a player tries to fly every tick
 
-They are stored in your world's persistent data.
+Local zones are stored in your world's persistent data.
 
 ## Global Zone
 
