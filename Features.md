@@ -3,7 +3,7 @@
 Here, most of the features are explained in more depth.
 
 Every restriction comes with its warning config value. They are not listed here, but their names in the config file should
-be self-explanatory. If a restriction is being enforced, a warning will appear above the player's hotbar by default. The warning config values can be used to disable that feature. The actual warning text is located in the [language file](https://github.com/JR1811/NeMuelch-FallFlyingRestrictions/tree/1.21.1/src/main/resources/assets/fallflyingrestrictions/lang) so if you are working with datapacks, you can adjust the texts or add your own language support.
+be self-explanatory. If a restriction is being enforced, a warning will appear above the player's hotbar by default. The warning config values can be used to disable that feature. The actual warning text is located in the typical [language file](https://github.com/JR1811/NeMuelch-FallFlyingRestrictions/tree/1.21.1/src/main/resources/assets/fallflyingrestrictions/lang) so if you are working with datapacks, you can adjust the texts or add your own language support.
 
 You can find your config file in your minecraft instance directory, `config/fallflyingrestrictions.json5`, where usually all other config files are located too. Json5 is being used to add comments to your config file.
 
