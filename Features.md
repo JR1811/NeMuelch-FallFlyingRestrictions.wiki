@@ -1,7 +1,7 @@
 # FallFlyingRestrictions Wiki
 
 Here, most of the features are explained in more depth. Also keep in mind that every restriction comes with their warning config values. They are not listed here, but their names in the config file should
-be self-explanatory.
+be self-explanatory. If a restriction is being enforced, a warning will appear above the player's hotbar by default. The warning config values can be used to disable that feature.
 
 You can find your config file in your minecraft instance directory, `config/fallflyingrestrictions.json5`, where usually all the other config files are located too. Json5 is being used to add comments to your config file.
 
