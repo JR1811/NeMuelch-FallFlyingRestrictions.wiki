@@ -122,4 +122,4 @@ You can check out `Center Pos` of your zones with the `print` command.
 
 # Notes
 
-A compatibility with [Area-Lib](https://modrinth.com/mod/area_lib) and potentially [Area Tools](https://modrinth.com/mod/area-tools) is currently being considered. This would make this mod more lightweight (and probably also more performant). It would add visual displays of the zones and add more features, too. Right now, they don't support the active versions of FallFlyingRestrictions (1.20.1 and 1.21.1) yet but if this will ever happen FallFlyingRestrictions will most likely switch over to their zone management systems.
+A compatibility with [Area-Lib](https://modrinth.com/mod/area_lib), and potentially [Area Tools](https://modrinth.com/mod/area-tools), is currently being considered. This would make this mod more lightweight (and probably also more performant). It would add visual displays of the zones and add more features, too. Right now, they don't support the active versions of FallFlyingRestrictions (1.20.1 and 1.21.1) yet but if this will ever happen FallFlyingRestrictions will most likely switch over to their zone management systems.
